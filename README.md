@@ -873,6 +873,26 @@ Place the skill folders in your workspace `skills/` directory.
 ### As packaged files
 Use the `.skill` archives from `package-skills/` for sharing or installation.
 
+### Optional Codex profile for explicit invocation
+
+If you only use the design tools for occasional reviews, you can keep the 52 `game-design-*` skills out of the automatic prompt and still select them by name, for example `$game-design-flow-audit`. The tradeoff is that an ordinary request about difficulty or pacing will no longer select those skills automatically.
+
+Run these commands from a clean checkout before copying the skill folders into Codex. The patch adds only `agents/openai.yaml` files. Keep those files with their respective skill folders.
+
+```sh
+git apply --check profiles/codex-explicit.patch
+git apply profiles/codex-explicit.patch
+```
+
+If the check reports an existing file, stop and review the local policy. To undo the change in the same checkout, run the following commands before refreshing your installed copies.
+
+```sh
+git apply --reverse --check profiles/codex-explicit.patch
+git apply --reverse profiles/codex-explicit.patch
+```
+
+The profile leaves the other skill folders and packaged `.skill` archives unchanged.
+
 ## Notes
 
 - Some skills are **audit skills** (diagnose what is true, weak, missing, or risky).

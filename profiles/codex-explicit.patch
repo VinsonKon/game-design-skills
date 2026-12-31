@@ -1,0 +1,364 @@
+diff --git a/game-design-attribution-audit/agents/openai.yaml b/game-design-attribution-audit/agents/openai.yaml
+new file mode 100644
+--- /dev/null
++++ b/game-design-attribution-audit/agents/openai.yaml
+@@ -0,0 +1,2 @@
++policy:
++  allow_implicit_invocation: false
+diff --git a/game-design-bartle-archetype-audit/agents/openai.yaml b/game-design-bartle-archetype-audit/agents/openai.yaml
+new file mode 100644
+--- /dev/null
++++ b/game-design-bartle-archetype-audit/agents/openai.yaml
+@@ -0,0 +1,2 @@
++policy:
++  allow_implicit_invocation: false
+diff --git a/game-design-big-five-personality-audit/agents/openai.yaml b/game-design-big-five-personality-audit/agents/openai.yaml
+new file mode 100644
+--- /dev/null
++++ b/game-design-big-five-personality-audit/agents/openai.yaml
+@@ -0,0 +1,2 @@
++policy:
++  allow_implicit_invocation: false
+diff --git a/game-design-brainstorm-methods/agents/openai.yaml b/game-design-brainstorm-methods/agents/openai.yaml
+new file mode 100644
+--- /dev/null
++++ b/game-design-brainstorm-methods/agents/openai.yaml
+@@ -0,0 +1,2 @@
++policy:
++  allow_implicit_invocation: false
+diff --git a/game-design-core-loop-extractor/agents/openai.yaml b/game-design-core-loop-extractor/agents/openai.yaml
+new file mode 100644
+--- /dev/null
++++ b/game-design-core-loop-extractor/agents/openai.yaml
+@@ -0,0 +1,2 @@
++policy:
++  allow_implicit_invocation: false
+diff --git a/game-design-creative-unblocker/agents/openai.yaml b/game-design-creative-unblocker/agents/openai.yaml
+new file mode 100644
+--- /dev/null
++++ b/game-design-creative-unblocker/agents/openai.yaml
+@@ -0,0 +1,2 @@
++policy:
++  allow_implicit_invocation: false
+diff --git a/game-design-design-pillars-extractor/agents/openai.yaml b/game-design-design-pillars-extractor/agents/openai.yaml
+new file mode 100644
+--- /dev/null
++++ b/game-design-design-pillars-extractor/agents/openai.yaml
+@@ -0,0 +1,2 @@
++policy:
++  allow_implicit_invocation: false
+diff --git a/game-design-emotional-canvas/agents/openai.yaml b/game-design-emotional-canvas/agents/openai.yaml
+new file mode 100644
+--- /dev/null
++++ b/game-design-emotional-canvas/agents/openai.yaml
+@@ -0,0 +1,2 @@
++policy:
++  allow_implicit_invocation: false
+diff --git a/game-design-failure-loop-audit/agents/openai.yaml b/game-design-failure-loop-audit/agents/openai.yaml
+new file mode 100644
+--- /dev/null
++++ b/game-design-failure-loop-audit/agents/openai.yaml
+@@ -0,0 +1,2 @@
++policy:
++  allow_implicit_invocation: false
+diff --git a/game-design-fairness-frustration-audit/agents/openai.yaml b/game-design-fairness-frustration-audit/agents/openai.yaml
+new file mode 100644
+--- /dev/null
++++ b/game-design-fairness-frustration-audit/agents/openai.yaml
+@@ -0,0 +1,2 @@
++policy:
++  allow_implicit_invocation: false
+diff --git a/game-design-fantasy-extractor/agents/openai.yaml b/game-design-fantasy-extractor/agents/openai.yaml
+new file mode 100644
+--- /dev/null
++++ b/game-design-fantasy-extractor/agents/openai.yaml
+@@ -0,0 +1,2 @@
++policy:
++  allow_implicit_invocation: false
+diff --git a/game-design-feature-prioritization/agents/openai.yaml b/game-design-feature-prioritization/agents/openai.yaml
+new file mode 100644
+--- /dev/null
++++ b/game-design-feature-prioritization/agents/openai.yaml
+@@ -0,0 +1,2 @@
++policy:
++  allow_implicit_invocation: false
+diff --git a/game-design-five-options/agents/openai.yaml b/game-design-five-options/agents/openai.yaml
+new file mode 100644
+--- /dev/null
++++ b/game-design-five-options/agents/openai.yaml
+@@ -0,0 +1,2 @@
++policy:
++  allow_implicit_invocation: false
+diff --git a/game-design-flow-audit/agents/openai.yaml b/game-design-flow-audit/agents/openai.yaml
+new file mode 100644
+--- /dev/null
++++ b/game-design-flow-audit/agents/openai.yaml
+@@ -0,0 +1,2 @@
++policy:
++  allow_implicit_invocation: false
+diff --git a/game-design-fogg-behavior-audit/agents/openai.yaml b/game-design-fogg-behavior-audit/agents/openai.yaml
+new file mode 100644
+--- /dev/null
++++ b/game-design-fogg-behavior-audit/agents/openai.yaml
+@@ -0,0 +1,2 @@
++policy:
++  allow_implicit_invocation: false
+diff --git a/game-design-friction-journey-audit/agents/openai.yaml b/game-design-friction-journey-audit/agents/openai.yaml
+new file mode 100644
+--- /dev/null
++++ b/game-design-friction-journey-audit/agents/openai.yaml
+@@ -0,0 +1,2 @@
++policy:
++  allow_implicit_invocation: false
+diff --git a/game-design-ftue-hero-journey-audit/agents/openai.yaml b/game-design-ftue-hero-journey-audit/agents/openai.yaml
+new file mode 100644
+--- /dev/null
++++ b/game-design-ftue-hero-journey-audit/agents/openai.yaml
+@@ -0,0 +1,2 @@
++policy:
++  allow_implicit_invocation: false
+diff --git a/game-design-goal-density-and-immediacy-audit/agents/openai.yaml b/game-design-goal-density-and-immediacy-audit/agents/openai.yaml
+new file mode 100644
+--- /dev/null
++++ b/game-design-goal-density-and-immediacy-audit/agents/openai.yaml
+@@ -0,0 +1,2 @@
++policy:
++  allow_implicit_invocation: false
+diff --git a/game-design-goal-framing/agents/openai.yaml b/game-design-goal-framing/agents/openai.yaml
+new file mode 100644
+--- /dev/null
++++ b/game-design-goal-framing/agents/openai.yaml
+@@ -0,0 +1,2 @@
++policy:
++  allow_implicit_invocation: false
+diff --git a/game-design-granular-player-motivation-audit/agents/openai.yaml b/game-design-granular-player-motivation-audit/agents/openai.yaml
+new file mode 100644
+--- /dev/null
++++ b/game-design-granular-player-motivation-audit/agents/openai.yaml
+@@ -0,0 +1,2 @@
++policy:
++  allow_implicit_invocation: false
+diff --git a/game-design-grow-design/agents/openai.yaml b/game-design-grow-design/agents/openai.yaml
+new file mode 100644
+--- /dev/null
++++ b/game-design-grow-design/agents/openai.yaml
+@@ -0,0 +1,2 @@
++policy:
++  allow_implicit_invocation: false
+diff --git a/game-design-ideal-outcome-backcasting/agents/openai.yaml b/game-design-ideal-outcome-backcasting/agents/openai.yaml
+new file mode 100644
+--- /dev/null
++++ b/game-design-ideal-outcome-backcasting/agents/openai.yaml
+@@ -0,0 +1,2 @@
++policy:
++  allow_implicit_invocation: false
+diff --git a/game-design-kpi-coverage-audit/agents/openai.yaml b/game-design-kpi-coverage-audit/agents/openai.yaml
+new file mode 100644
+--- /dev/null
++++ b/game-design-kpi-coverage-audit/agents/openai.yaml
+@@ -0,0 +1,2 @@
++policy:
++  allow_implicit_invocation: false
+diff --git a/game-design-leaderboard-audit/agents/openai.yaml b/game-design-leaderboard-audit/agents/openai.yaml
+new file mode 100644
+--- /dev/null
++++ b/game-design-leaderboard-audit/agents/openai.yaml
+@@ -0,0 +1,2 @@
++policy:
++  allow_implicit_invocation: false
+diff --git a/game-design-leaderboard-builder/agents/openai.yaml b/game-design-leaderboard-builder/agents/openai.yaml
+new file mode 100644
+--- /dev/null
++++ b/game-design-leaderboard-builder/agents/openai.yaml
+@@ -0,0 +1,2 @@
++policy:
++  allow_implicit_invocation: false
+diff --git a/game-design-molyneux-lens/agents/openai.yaml b/game-design-molyneux-lens/agents/openai.yaml
+new file mode 100644
+--- /dev/null
++++ b/game-design-molyneux-lens/agents/openai.yaml
+@@ -0,0 +1,2 @@
++policy:
++  allow_implicit_invocation: false
+diff --git a/game-design-multiplayer-feature-audit/agents/openai.yaml b/game-design-multiplayer-feature-audit/agents/openai.yaml
+new file mode 100644
+--- /dev/null
++++ b/game-design-multiplayer-feature-audit/agents/openai.yaml
+@@ -0,0 +1,2 @@
++policy:
++  allow_implicit_invocation: false
+diff --git a/game-design-novelty-spectrum-audit/agents/openai.yaml b/game-design-novelty-spectrum-audit/agents/openai.yaml
+new file mode 100644
+--- /dev/null
++++ b/game-design-novelty-spectrum-audit/agents/openai.yaml
+@@ -0,0 +1,2 @@
++policy:
++  allow_implicit_invocation: false
+diff --git a/game-design-one-page-design-doc/agents/openai.yaml b/game-design-one-page-design-doc/agents/openai.yaml
+new file mode 100644
+--- /dev/null
++++ b/game-design-one-page-design-doc/agents/openai.yaml
+@@ -0,0 +1,2 @@
++policy:
++  allow_implicit_invocation: false
+diff --git a/game-design-one-thing-to-remove/agents/openai.yaml b/game-design-one-thing-to-remove/agents/openai.yaml
+new file mode 100644
+--- /dev/null
++++ b/game-design-one-thing-to-remove/agents/openai.yaml
+@@ -0,0 +1,2 @@
++policy:
++  allow_implicit_invocation: false
+diff --git a/game-design-option-generation/agents/openai.yaml b/game-design-option-generation/agents/openai.yaml
+new file mode 100644
+--- /dev/null
++++ b/game-design-option-generation/agents/openai.yaml
+@@ -0,0 +1,2 @@
++policy:
++  allow_implicit_invocation: false
+diff --git a/game-design-peak-end-audit/agents/openai.yaml b/game-design-peak-end-audit/agents/openai.yaml
+new file mode 100644
+--- /dev/null
++++ b/game-design-peak-end-audit/agents/openai.yaml
+@@ -0,0 +1,2 @@
++policy:
++  allow_implicit_invocation: false
+diff --git a/game-design-perceived-randomness-audit/agents/openai.yaml b/game-design-perceived-randomness-audit/agents/openai.yaml
+new file mode 100644
+--- /dev/null
++++ b/game-design-perceived-randomness-audit/agents/openai.yaml
+@@ -0,0 +1,2 @@
++policy:
++  allow_implicit_invocation: false
+diff --git a/game-design-pitch-deck-audit/agents/openai.yaml b/game-design-pitch-deck-audit/agents/openai.yaml
+new file mode 100644
+--- /dev/null
++++ b/game-design-pitch-deck-audit/agents/openai.yaml
+@@ -0,0 +1,2 @@
++policy:
++  allow_implicit_invocation: false
+diff --git a/game-design-player-motivation-audit/agents/openai.yaml b/game-design-player-motivation-audit/agents/openai.yaml
+new file mode 100644
+--- /dev/null
++++ b/game-design-player-motivation-audit/agents/openai.yaml
+@@ -0,0 +1,2 @@
++policy:
++  allow_implicit_invocation: false
+diff --git a/game-design-player-need-satisfaction-audit/agents/openai.yaml b/game-design-player-need-satisfaction-audit/agents/openai.yaml
+new file mode 100644
+--- /dev/null
++++ b/game-design-player-need-satisfaction-audit/agents/openai.yaml
+@@ -0,0 +1,2 @@
++policy:
++  allow_implicit_invocation: false
+diff --git a/game-design-player-persona-extractor/agents/openai.yaml b/game-design-player-persona-extractor/agents/openai.yaml
+new file mode 100644
+--- /dev/null
++++ b/game-design-player-persona-extractor/agents/openai.yaml
+@@ -0,0 +1,2 @@
++policy:
++  allow_implicit_invocation: false
+diff --git a/game-design-player-perspective-reframe/agents/openai.yaml b/game-design-player-perspective-reframe/agents/openai.yaml
+new file mode 100644
+--- /dev/null
++++ b/game-design-player-perspective-reframe/agents/openai.yaml
+@@ -0,0 +1,2 @@
++policy:
++  allow_implicit_invocation: false
+diff --git a/game-design-player-segment-perception-audit/agents/openai.yaml b/game-design-player-segment-perception-audit/agents/openai.yaml
+new file mode 100644
+--- /dev/null
++++ b/game-design-player-segment-perception-audit/agents/openai.yaml
+@@ -0,0 +1,2 @@
++policy:
++  allow_implicit_invocation: false
+diff --git a/game-design-player-values-mapper/agents/openai.yaml b/game-design-player-values-mapper/agents/openai.yaml
+new file mode 100644
+--- /dev/null
++++ b/game-design-player-values-mapper/agents/openai.yaml
+@@ -0,0 +1,2 @@
++policy:
++  allow_implicit_invocation: false
+diff --git a/game-design-premium-pass-audit/agents/openai.yaml b/game-design-premium-pass-audit/agents/openai.yaml
+new file mode 100644
+--- /dev/null
++++ b/game-design-premium-pass-audit/agents/openai.yaml
+@@ -0,0 +1,2 @@
++policy:
++  allow_implicit_invocation: false
+diff --git a/game-design-prosocial-session-chapters/agents/openai.yaml b/game-design-prosocial-session-chapters/agents/openai.yaml
+new file mode 100644
+--- /dev/null
++++ b/game-design-prosocial-session-chapters/agents/openai.yaml
+@@ -0,0 +1,2 @@
++policy:
++  allow_implicit_invocation: false
+diff --git a/game-design-prototype-intent-audit/agents/openai.yaml b/game-design-prototype-intent-audit/agents/openai.yaml
+new file mode 100644
+--- /dev/null
++++ b/game-design-prototype-intent-audit/agents/openai.yaml
+@@ -0,0 +1,2 @@
++policy:
++  allow_implicit_invocation: false
+diff --git a/game-design-prototyping-companion/agents/openai.yaml b/game-design-prototyping-companion/agents/openai.yaml
+new file mode 100644
+--- /dev/null
++++ b/game-design-prototyping-companion/agents/openai.yaml
+@@ -0,0 +1,2 @@
++policy:
++  allow_implicit_invocation: false
+diff --git a/game-design-roadblock-reframing/agents/openai.yaml b/game-design-roadblock-reframing/agents/openai.yaml
+new file mode 100644
+--- /dev/null
++++ b/game-design-roadblock-reframing/agents/openai.yaml
+@@ -0,0 +1,2 @@
++policy:
++  allow_implicit_invocation: false
+diff --git a/game-design-smart-goal-audit/agents/openai.yaml b/game-design-smart-goal-audit/agents/openai.yaml
+new file mode 100644
+--- /dev/null
++++ b/game-design-smart-goal-audit/agents/openai.yaml
+@@ -0,0 +1,2 @@
++policy:
++  allow_implicit_invocation: false
+diff --git a/game-design-social-satisfaction-matrix/agents/openai.yaml b/game-design-social-satisfaction-matrix/agents/openai.yaml
+new file mode 100644
+--- /dev/null
++++ b/game-design-social-satisfaction-matrix/agents/openai.yaml
+@@ -0,0 +1,2 @@
++policy:
++  allow_implicit_invocation: false
+diff --git a/game-design-systematizing-empathizing-audit/agents/openai.yaml b/game-design-systematizing-empathizing-audit/agents/openai.yaml
+new file mode 100644
+--- /dev/null
++++ b/game-design-systematizing-empathizing-audit/agents/openai.yaml
+@@ -0,0 +1,2 @@
++policy:
++  allow_implicit_invocation: false
+diff --git a/game-design-thinking-fast-and-slow-audit/agents/openai.yaml b/game-design-thinking-fast-and-slow-audit/agents/openai.yaml
+new file mode 100644
+--- /dev/null
++++ b/game-design-thinking-fast-and-slow-audit/agents/openai.yaml
+@@ -0,0 +1,2 @@
++policy:
++  allow_implicit_invocation: false
+diff --git a/game-design-transformative-reuse/agents/openai.yaml b/game-design-transformative-reuse/agents/openai.yaml
+new file mode 100644
+--- /dev/null
++++ b/game-design-transformative-reuse/agents/openai.yaml
+@@ -0,0 +1,2 @@
++policy:
++  allow_implicit_invocation: false
+diff --git a/game-design-unknown-unknowns-prototyping/agents/openai.yaml b/game-design-unknown-unknowns-prototyping/agents/openai.yaml
+new file mode 100644
+--- /dev/null
++++ b/game-design-unknown-unknowns-prototyping/agents/openai.yaml
+@@ -0,0 +1,2 @@
++policy:
++  allow_implicit_invocation: false
+diff --git a/game-design-zeigarnik-effect-audit/agents/openai.yaml b/game-design-zeigarnik-effect-audit/agents/openai.yaml
+new file mode 100644
+--- /dev/null
++++ b/game-design-zeigarnik-effect-audit/agents/openai.yaml
+@@ -0,0 +1,2 @@
++policy:
++  allow_implicit_invocation: false
